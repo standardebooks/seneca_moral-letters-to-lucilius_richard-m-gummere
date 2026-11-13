@@ -60,7 +60,7 @@
 		<dc:source>https://archive.org/details/adluciliumepistu03sene</dc:source>
 		<meta property="schema:wordCount">213458</meta>
 		<meta property="schema:educationalLevel">65.96</meta>
-		<link href="https://en.wikipedia.org/wiki/Moral_Letters_to_Lucilius" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/Epistulae_Morales_ad_Lucilium" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
 		<link href="https://github.com/standardebooks/seneca_moral-letters-to-lucilius_richard-m-gummere" refines="#vcs-repository" rel="schema:codeRepository"/>
